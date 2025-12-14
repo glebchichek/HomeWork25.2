@@ -16,7 +16,7 @@ int main() {
     B.FillRandom(1, 9);
     B.Print();
 
-    cout << "A + B:\n";
+    cout << "A + B:\n"; 
     (A + B).Print();
 
     cout << "A - B:\n";
